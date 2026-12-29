@@ -52,16 +52,6 @@ One team. One process. AI-native by default — it shapes how we discover, desig
 [![Blender](https://img.shields.io/badge/Blender-F5792A?logo=blender&logoColor=white)](https://blender.org)
 [![Adobe](https://img.shields.io/badge/Adobe_Suite-FF0000?logo=adobe&logoColor=white)](https://adobe.com)
 
-## Founders
-
-| Role | Name |
-|---|---|
-| Founder | [Berke Erdoğan](https://github.com/berkeerdo) |
-| Co-Founder & CPO | Mücahit |
-| Co-Founder & CCO | Ezgi Ergül |
-
----
-
 <div align="center">
 
 **Based in Istanbul · Working globally**
